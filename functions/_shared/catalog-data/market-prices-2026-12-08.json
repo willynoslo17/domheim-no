@@ -1,0 +1,47 @@
+[
+ {
+  "pid": "1426392377345576960",
+  "sku": "CJZS1251237",
+  "name": "Moderne bokstøtter i metall",
+  "priceNok": 549,
+  "supplierCostMaxUsd": 21.4445,
+  "fallbackFreightUsd": 15,
+  "landedCostNok": 393.6,
+  "netAfterMvaFeesNok": 422.73,
+  "profitNokNoShipping": 29.13,
+  "certificateRequired": false,
+  "competitors": [
+   {
+    "shop": "KARE Bokstøtte Art Ball 2 stk",
+    "priceNok": 1379,
+    "url": "https://www.kare.no/p/bokstotte-art-ball-2sett"
+   },
+   {
+    "shop": "Chilli Orvic bokstøtte antikk gull",
+    "priceNok": 1499,
+    "url": "https://www.chilli.no/innredning/dekorasjon/pyntegjenstand/bokst%C3%B8tte/orvic-bokstod-49x18-cm-antikk-gull-p3107134"
+   }
+  ],
+  "checked": "2026-12-08"
+ },
+ {
+  "pid": "1614133966427140096",
+  "sku": "CJCJ1662999",
+  "name": "Flettet kurv i bambus og rotting",
+  "priceNok": 349,
+  "supplierCostMaxUsd": 7.7408,
+  "fallbackFreightUsd": 15,
+  "landedCostNok": 245.6,
+  "netAfterMvaFeesNok": 268.73,
+  "profitNokNoShipping": 23.13,
+  "certificateRequired": false,
+  "competitors": [
+   {
+    "shop": "Myrsveens Landhandleri Hønekurv",
+    "priceNok": 379,
+    "url": "https://myrsveens-landhandleri.no/products/kurv-med-hone"
+   }
+  ],
+  "checked": "2026-12-08"
+ }
+]
