@@ -39,6 +39,13 @@
     "bookends"
   ],
   "pids": [
+    "DDCF511D-DC71-425E-AC31-8AFBF2A98FD2",
+    "1448455618976419840",
+    "1369220301346443264",
+    "D202A8AE-2173-420B-A223-9F3F4D227160",
+    "012087E2-0001-46A9-85E3-4F400E71E1E4",
+    "1369121884590968832",
+    "5DA8C827-8C4C-45C0-BCE8-90533B59BA98",
     "1420973530220204032",
     "2507101438491629200",
     "1423108454645633024",
@@ -100,6 +107,83 @@
   "maxUsd": 33.3,
   "exclude": "\\b(usb|electric\\w*|rechargeable|led|leds|smart|automatic|wireless|battery|batteries|charging|charger|bluetooth|gps|camera|fountain|ultrasonic|laser|lamp|lights?|light-up|luminous|glowing|heated|heating|heater|fan|vacuum|inflator|power bank|speaker|sensor|solar|digital|display|remote|motor|timer|humidifier|diffuser|projector|clock|plug|socket|volt|12v|24v)\\b|\\b(pets?|dogs?|cats?|car|auto|vehicle|kids? toys?|toys?|sexy|lingerie|tattoo|wedding dress)\\b",
   "products": [
+    {
+      "id": "DDCF511D-DC71-425E-AC31-8AFBF2A98FD2",
+      "sku": "CJJJJFKD00608",
+      "name": "Tuftet putetrekk med tekstur",
+      "nameEn": "Tufted pillow cushion cover",
+      "category": "Hjem og interiør",
+      "image": "https://cf.cjdropshipping.com/20200721/2038133391632.jpg",
+      "supplierPriceMaxUsd": 5.85,
+      "keyword": "cushion cover",
+      "description": "Mykt og dekorativt putetrekk med tuftet mønster som gir sofaen eller sengen et lunt uttrykk. Leveres uten innerpute."
+    },
+    {
+      "id": "1448455618976419840",
+      "sku": "CJJT1317776",
+      "name": "Mykt pledd i fuskepels",
+      "nameEn": "Warm Fluffy Shaggy Throw Blanket Bedspread Faux Fur Sofa Nap Blanket Bed Cover",
+      "category": "Hjem og interiør",
+      "image": "https://cf.cjdropshipping.com/89c265f9-60b6-4d33-8e22-98714445aac4.jpg",
+      "supplierPriceMaxUsd": 33.03,
+      "keyword": "throw blanket",
+      "description": "Lunt og fluffy pledd i myk fuskepels – perfekt i sofaen, godstolen eller som sengeteppe på kalde kvelder."
+    },
+    {
+      "id": "1369220301346443264",
+      "sku": "CJCL1036128",
+      "name": "Håndvevd bohemsk veggteppe og gardin",
+      "nameEn": "Bohemian Hand-Woven Tapestry Curtain Partition Bohemian Wedding Background Hanging Curtain Curtain Decoration",
+      "category": "Hjem og interiør",
+      "image": "https://cf.cjdropshipping.com/1615282088921.jpg",
+      "supplierPriceMaxUsd": 11.86,
+      "keyword": "linen curtain",
+      "description": "Dekorativt håndvevd veggteppe i bohemsk stil som kan brukes som gardin, romdeler eller veggpynt."
+    },
+    {
+      "id": "D202A8AE-2173-420B-A223-9F3F4D227160",
+      "sku": "CJJJJTJT21228",
+      "name": "Oppbevaringskurv i rotting",
+      "nameEn": "Rattan storage basket",
+      "category": "Hjem og interiør",
+      "image": "https://cf.cjdropshipping.com/20200928/1874195149482.jpg",
+      "supplierPriceMaxUsd": 22.31,
+      "keyword": "woven basket",
+      "description": "Praktisk og tidløs oppbevaringskurv i flettet rotting til stue, bad, gang eller hylle."
+    },
+    {
+      "id": "012087E2-0001-46A9-85E3-4F400E71E1E4",
+      "sku": "CJJJJTFZ00235",
+      "name": "Kleshengere i plast med krok",
+      "nameEn": "Clothes Hanger Plastic Storage Hanger Hanger Hook",
+      "category": "Hjem og interiør",
+      "image": "https://cf.cjdropshipping.com/20190701/1307244100341.png",
+      "supplierPriceMaxUsd": 7.56,
+      "keyword": "clothes hanger",
+      "description": "Slanke og praktiske kleshengere i slitesterk plast som holder orden i garderoben og sparer plass."
+    },
+    {
+      "id": "1369121884590968832",
+      "sku": "CJJT1035402",
+      "name": "Sklisikkert teppe i persisk stil",
+      "nameEn": "Persian Rug Living Room Rug Bedroom Rug Door Mat Non-slip",
+      "category": "Hjem og interiør",
+      "image": "https://cf.cjdropshipping.com/1615258846240.jpg",
+      "supplierPriceMaxUsd": 3.46,
+      "keyword": "door mat",
+      "description": "Dekorativt gulvteppe og dørmatte i klassisk persisk mønster med sklisikker bakside til stue, gang eller soverom."
+    },
+    {
+      "id": "5DA8C827-8C4C-45C0-BCE8-90533B59BA98",
+      "sku": "CJJJJTCC00781",
+      "name": "Keramikkvase i nordisk stil",
+      "nameEn": "Nordic decoration ceramic vase",
+      "category": "Hjem og interiør",
+      "image": "https://cf.cjdropshipping.com/20200710/114390192498.jpg",
+      "supplierPriceMaxUsd": 6.79,
+      "keyword": "ceramic vase",
+      "description": "Minimalistisk keramikkvase i ren nordisk design – fin både med tørkede strå og friske blomster."
+    },
     {
       "id": "4A0F00E0-4DF9-4101-BB64-D61168FBBBB0",
       "sku": "CJJJJTCF00771",
