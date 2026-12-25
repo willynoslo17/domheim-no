@@ -39,6 +39,10 @@
     "bookends"
   ],
   "pids": [
+    "25DA13B3-EA4E-481C-B043-16690D737A6A",
+    "1367408337569845248",
+    "41127646-71D8-43CE-956F-7E3FE8CB642E",
+    "1379682783781326848",
     "DDCF511D-DC71-425E-AC31-8AFBF2A98FD2",
     "1448455618976419840",
     "1369220301346443264",
@@ -107,6 +111,46 @@
   "maxUsd": 33.3,
   "exclude": "\\b(usb|electric\\w*|rechargeable|led|leds|smart|automatic|wireless|battery|batteries|charging|charger|bluetooth|gps|camera|fountain|ultrasonic|laser|lamp|lights?|light-up|luminous|glowing|heated|heating|heater|fan|vacuum|inflator|power bank|speaker|sensor|solar|digital|display|remote|motor|timer|humidifier|diffuser|projector|clock|plug|socket|volt|12v|24v)\\b|\\b(pets?|dogs?|cats?|car|auto|vehicle|kids? toys?|toys?|sexy|lingerie|tattoo|wedding dress)\\b",
   "products": [
+    {
+      "id": "25DA13B3-EA4E-481C-B043-16690D737A6A",
+      "sku": "CJJJJFKD00849",
+      "name": "Putetrekk til sofa",
+      "nameEn": "Sofa cushion cover",
+      "category": "Hjem og interiør",
+      "image": "https://cf.cjdropshipping.com/2059/42006656909980.jpg",
+      "supplierPriceMaxUsd": 0.86,
+      "keyword": "cj-batch2-no-cert"
+    },
+    {
+      "id": "1367408337569845248",
+      "sku": "CJJT1028884",
+      "name": "Gulvteppe i jute",
+      "nameEn": "Jute Rug Area Rugs",
+      "category": "Hjem og interiør",
+      "image": "https://cf.cjdropshipping.com/1614850282338.jpg",
+      "supplierPriceMaxUsd": 3.38,
+      "keyword": "cj-batch2-no-cert"
+    },
+    {
+      "id": "41127646-71D8-43CE-956F-7E3FE8CB642E",
+      "sku": "CJJJJTFZ00323",
+      "name": "Plassbesparende kleshenger med 9 hull",
+      "nameEn": "9-hole Clothes Hanger Organizer Space Saving Hanger",
+      "category": "Hjem og interiør",
+      "image": "https://oss-cf.cjdropshipping.com/product/2025/02/28/07/7803f0b7-0058-4d8a-8fae-2b9ad45b494c.jpg",
+      "supplierPriceMaxUsd": 0.2,
+      "keyword": "cj-batch2-no-cert"
+    },
+    {
+      "id": "1379682783781326848",
+      "sku": "CJKD1069197",
+      "name": "Putetrekk med brodert jacquardmønster",
+      "nameEn": "Embroidered Jacquard Cushion Cover",
+      "category": "Hjem og interiør",
+      "image": "https://cf.cjdropshipping.com/1617776385515.jpg",
+      "supplierPriceMaxUsd": 1.39,
+      "keyword": "cj-batch2-no-cert"
+    },
     {
       "id": "DDCF511D-DC71-425E-AC31-8AFBF2A98FD2",
       "sku": "CJJJJFKD00608",
